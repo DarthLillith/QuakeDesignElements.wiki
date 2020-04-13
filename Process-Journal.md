@@ -17,7 +17,8 @@
 ![FeedB](https://github.com/DarthLillith/QuakeDesignElements/blob/master/id1/maps/QuakeFeedBackGraph.png)
 
 > This is one of the new rooms, while I don't have a before of the pillars, they were originally just squares. 
-![FeedB]()
+
+![FeedB](https://github.com/DarthLillith/QuakeDesignElements/blob/master/SquareMap.png)
 
 > I still want to change all of my enclosures and base layouts to a octagon but I wanted to focus on finishing the map first. My biggest challenge so far is the teleport pads, but I believe I'm close to fixing them.
 ![FeedB]()
