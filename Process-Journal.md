@@ -1,10 +1,12 @@
+### 1MAR2020
+
 > 1. I decided to create a high paced circular map that focused on controlling the high ground but at great risk. 1Mar20
 > 2. I created my first draft of my 2d top down map. 2Mar20
 
 
 ### 11MAR2020
 
-> 1. I finished my second iteration of my map, in this one I created stairs, a way to access the basement, a lava/water barrier and a lot more versatility. After finishing the tutorial videos I now have  a clear view of how to change my map to look more circular, instead of a square I want the map to be a large octagon, or decagon. 
+>  I finished my second iteration of my map, in this one I created stairs, a way to access the basement, a lava/water barrier and a lot more versatility. After finishing the tutorial videos I now have  a clear view of how to change my map to look more circular, instead of a square I want the map to be a large octagon, or decagon. 
 
 ### 1APR2020
 
@@ -19,7 +21,6 @@
 ### 10APR2020
 > This is one of the new rooms, while I don't have a before of the pillars, they were originally just squares. 
 ![FeedB](https://github.com/DarthLillith/QuakeDesignElements/blob/master/NewGeom.png)
-
 ### 13APR2020
 > I still want to change all of my enclosures and base layouts to a octagon but I wanted to focus on finishing the map first. My biggest challenge so far is the teleport pads, but I believe I'm close to fixing them.
 ![FeedB](https://github.com/DarthLillith/QuakeDesignElements/blob/master/SquareMap.png)
