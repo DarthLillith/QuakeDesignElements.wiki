@@ -5,3 +5,13 @@
 ### 11MAR2020
 
 > 1. I finished my second iteration of my map, in this one I created stairs, a way to access the basement, a lava/water barrier and a lot more versatility. After finishing the tutorial videos I now have  a clear view of how to change my map to look more circular, instead of a square I want the map to be a large octagon, or decagon. 
+
+### 1APR2020
+
+> I added two side areas that you can access through the basement, and put teleprompters in them that take you to the top of the center so you have multiple avenues of approach.I added lighting and created a dark horror-esque atmosphere with lots of shadows. I experimented with some weird geometry in the side rooms, and added a jump challenge. 
+
+### 6APR2020
+
+> After testing my map the first time 
+
+![Alt Text](url)
