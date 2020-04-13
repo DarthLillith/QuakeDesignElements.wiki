@@ -15,3 +15,9 @@
 > My first testing revealed some strong points I want to improve even more, and some areas that need work. While everyone agreed that the map was pretty easy to learn, I did get feedback that the stairs and platforms were difficult to use. While I did want players to have the risk of falling off, I didn't want players to ignore the stairs completely in favor of going to the teleport pads. The map did induce the fast paced action I desired, there were some issues with spawn killing. 
 
 ![FeedB](https://github.com/DarthLillith/QuakeDesignElements/blob/master/id1/maps/QuakeFeedBackGraph.png)
+
+> This is one of the new rooms, while I don't have a before of the pillars, they were originally just squares. 
+![FeedB]()
+
+> I still want to change all of my enclosures and base layouts to a octagon but I wanted to focus on finishing the map first. My biggest challenge so far is the teleport pads, but I believe I'm close to fixing them.
+![FeedB]()
