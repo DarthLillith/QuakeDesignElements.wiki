@@ -12,6 +12,6 @@
 
 ### 6APR2020
 
-> After testing my map the first time 
+> My first testing revealed some strong points I want to improve on and some areas that need work. While everyone agreed that the map was pretty easy to learn I did get feedback that the stairs and platforms were difficult to us While I did want there to a chance of falling off, I didn't want players to ignore the stairs completely in favor of going to the teleport pads. While the map did induce the fast paced action I desired there were some issues with spawn killing. 
 
 ![FeedB](https://github.com/DarthLillith/QuakeDesignElements/blob/master/id1/maps/QuakeFeedBackGraph.png)
