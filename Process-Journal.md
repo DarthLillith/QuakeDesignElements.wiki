@@ -18,8 +18,8 @@
 
 ![FeedB](https://github.com/DarthLillith/QuakeDesignElements/blob/master/id1/maps/QuakeFeedBackGraph.png)
 
-### 10APR2020
-> This is one of the new rooms, while I don't have a before of the pillars, they were originally just squares. 
+### 8APR2020
+> This is one of the new rooms, while I don't have a before picture of the pillars, they were originally just squares. I also improved on these before I watched the easy pillar/columns video so for my next iteration they can be improved even more.  
 ![FeedB](https://github.com/DarthLillith/QuakeDesignElements/blob/master/NewGeom.png)
 ### 13APR2020
 > I still want to change all of my enclosures and base layouts to a octagon but I wanted to focus on finishing the map first. My biggest challenge so far is the teleport pads, but I believe I'm close to fixing them.
