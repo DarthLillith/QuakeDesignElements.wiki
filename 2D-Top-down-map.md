@@ -1,2 +1,2 @@
-![HighGround 2dMap](https://docs.google.com/drawings/d/1fWwfkuLkaWWyUvg_L1UoDlag3zocCB33vjWmuMiBUa8/edit?usp=sharing)
+![HighGround 2dMap](https://github.com/DarthLillith/QuakeDesignElements/blob/master/HighGround2DMap.jpg)
 
