@@ -29,8 +29,7 @@
 #### My large enclosure has now become an octagon, also based off the feedback that I received I made the main enclosure a lot larger as players said they felt cramped.I also added a lot more lighting. I was going for a dark mysterious level but my testers said it was too dark. 
 
 ## 15APR2020
-#### I made some major changes on this iteration mostly changing a lot of my other square geometry into more pleasing shapes. I also got my teleporter's to work. I also had some minor texture issues, and added in my music files. 
-I also added a screen shot area in my wiki.
+#### I made some major changes on this iteration mostly changing a lot of my other square geometry into more pleasing shapes. I also got my teleporter's to work. I also had some minor texture issues, and added in my music files. I also added a screen shot area in my wiki.
 ![Changed Architecture]()
 
 ![New Textures]()
