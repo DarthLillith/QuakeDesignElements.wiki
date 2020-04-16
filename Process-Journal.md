@@ -34,4 +34,4 @@
 ![Old Architecture](https://github.com/DarthLillith/QuakeDesignElements/blob/master/Arch1%20(2).png)
 ![Changed Architecture](https://github.com/DarthLillith/QuakeDesignElements/blob/master/UpdatedGeom%20(2).png)
 
-Here is an example of my new columns and changing the walkways so that they are not simple rectangles. 
+#### Here is an example of my new columns and changing the walkways so that they are not simple rectangles. 
