@@ -30,7 +30,8 @@
 
 ## 15APR2020
 #### I made some major changes on this iteration mostly changing a lot of my other square geometry into more pleasing shapes. I also got my teleporter's to work. I also had some minor texture issues, and added in my music files. I also added a screen shot area in my wiki.
-![Changed Architecture]()
 
-![New Textures]()
+![Old Architecture](https://github.com/DarthLillith/QuakeDesignElements/blob/master/Arch1%20(2).png)
+![Changed Architecture](https://github.com/DarthLillith/QuakeDesignElements/blob/master/UpdatedGeom%20(2).png)
+
 
