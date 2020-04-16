@@ -25,5 +25,8 @@
 ## 13APR2020
 ####  I still want to change all of my enclosures and base layouts to a octagon but I wanted to focus on finishing the map first. My biggest challenge so far is the teleport pads, but I believe I'm close to fixing them.
 ![FeedB](https://github.com/DarthLillith/QuakeDesignElements/blob/master/SquareMap.png)
-## 15APR2020
-#### My large enclosure has now become an octagon, also based off the feedback that I received I made the main enclosure a lot larger as players said they felt cramped. I changed a lot of my other square geometry into more pleasing shapes. And got my teleporter's to work.  
+## 14APR2020
+#### My large enclosure has now become an octagon, also based off the feedback that I received I made the main enclosure a lot larger as players said they felt cramped.I also added a lot more lighting. I was going for a dark mysterious level but my testers said it was too dark. 
+
+##15APR2020
+#### I made some major changes on this iteration mostly changing a lot of my other square geometry into more pleasing shapes. I also got my teleporter's to work. I also had some minor texture issues, and added in my music files. 
